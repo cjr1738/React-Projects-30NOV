@@ -66,3 +66,58 @@
 // Look for the @keyframes ribbon-scroll rule.
 
 /* --- YOUR COMPONENT CODE GOES HERE --- */
+
+import {motion} from "framer-motion";
+
+
+export default function RibbonTicker(){
+
+
+const blends = [
+
+        "Jamaican Blue Mountain",
+        "Yirgacheffe",
+        "Tanzania Peaberry",
+        "Panama Geisha",
+        "Vietnamese Robusta",
+        "Brazilian Santos",
+        "Costa Rica Tarrazu",
+        "Guatemala Antigua",
+        "Kenya AA",
+        "Sumatra Mandheling",
+        "Kona",
+        "Colombian Supremo",
+        "Ethiopian Harrar",
+        "Arabian Mocha",
+        "Red Sulawesi"
+];
+
+
+const items = [...blends, ...blends];
+
+return (
+
+    <div className="ribbon-ticker-container">
+        <div className="ribbon-ticker">
+            <div className="ribbon-track">
+                {console.log("items before map: ", items)}
+                {items.map((name,i) => {
+                    console.log(`map is on item#${i}:`, name);
+                    return(
+                        <motion.span
+                            key={i}
+                            className="ribbon-item"
+                            whileHover={{scale:1.1, color: "#f0b955"}}
+                            transition={{type: "spring", stiffness: 300}}
+                            >
+                            {name} <span className="ribbon-dot">✦</span>
+                            </motion.span>
+                    )
+                })}
+            </div>
+        </div>
+    </div>
+
+)
+
+}
