@@ -58,6 +58,7 @@ import HeroSection from "./components/HeroSection";
 import FooterSection from "./components/FooterSection"
 import RibbonTicker from "./components/RibbonTicker";
 import NavBar from "./components/NavBar";
+import FeaturesSection from "./components/FeaturesSection";
 export default function App() {
 
 
@@ -79,7 +80,7 @@ export default function App() {
 
             {/* Features/carousel */}
             <section className="features bg-features" id="shop">
-                {/* FeaturesComponent */}
+                <FeaturesSection/>
             </section>
 
             {/* Product Showcase */}
